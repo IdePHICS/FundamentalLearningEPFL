@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "seed": 411,
+  "sentiment": {
+    "name": "UCI Sentiment Labelled Sentences",
+    "source_page": "https://archive.ics.uci.edu/dataset/331/sentiment+labelled+sentences",
+    "source_archive_url": "https://archive.ics.uci.edu/static/public/331/sentiment+labelled+sentences.zip",
+    "source_archive_sha256": "afc26626d710899948693e1a61405dce197f57ffa719fa1130d346b4cc095343",
+    "source_archive_bytes": 84188,
+    "citation": "Kotzias, D. (2015). Sentiment Labelled Sentences. UCI Machine Learning Repository. https://doi.org/10.24432/C57604",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "raw_records": 3000,
+    "retained_records": 2982,
+    "dropped_records": 18,
+    "dropped_examples": [
+      {
+        "id": "uci-amazon-0524",
+        "reason": "exact_whitespace_normalized_duplicate",
+        "retained_id": "uci-amazon-0018"
+      },
+      {
+        "id": "uci-amazon-0744",
+        "reason": "exact_whitespace_normalized_duplicate",
+        "retained_id": "uci-amazon-0179"
+      },
+      {
+        "id": "uci-amazon-0543",
+        "reason": "exact_whitespace_normalized_duplicate",
+        "retained_id": "uci-amazon-0180"
+      },
+      {
+        "id": "uci-amazon-0285",
+        "reason": "exact_whitespace_normalized_duplicate",
+        "retained_id": "uci-amazon-0187"
+      },
+      {
+        "id": "uci-amazon-0407",
+        "reason": "exact_whitespace_normalized_duplicate",
+        "retained_id": "uci-amazon-0262"
+      },
+      {
+        "id": "uci-amazon-0792",
+        "reason": "exact_whitespace_normalized_duplicate",
+        "retained_id": "uci-amazon-0290"
+      },
+      {
+        "id": "uci-imdb-0105",
+        "reason": "exact_whitespace_normalized_duplicate",
+        "retained_id": "uci-amazon-0337"
+      },
+      {
+        "id": "uci-amazon-0778",
+        "reason": "exact_whitespace_normalized_duplicate",
+        "retained_id": "uci-amazon-0392"
+      },
+      {
+        "id": "uci-amazon-0892",
+        "reason": "exact_whitespace_normalized_duplicate",
+        "retained_id": "uci-amazon-0402"
+      },
+      {
+        "id": "uci-amazon-0748",
+        "reason": "exact_whitespace_normalized_duplicate",
+        "retained_id": "uci-amazon-0446"
+      },
+      {
+        "id": "uci-amazon-0896",
+        "reason": "exact_whitespace_normalized_duplicate",
+        "retained_id": "uci-amazon-0647"
+      },
+      {
+        "id": "uci-imdb-0363",
+        "reason": "exact_whitespace_normalized_duplicate",
+        "retained_id": "uci-imdb-0090"
+      },
+      {
+        "id": "uci-imdb-0788",
+        "reason": "exact_whitespace_normalized_duplicate",
+        "retained_id": "uci-imdb-0125"
+      },
+      {
+        "id": "uci-imdb-0585",
+        "reason": "exact_whitespace_normalized_duplicate",
+        "retained_id": "uci-imdb-0572"
+      },
+      {
+        "id": "uci-yelp-0814",
+        "reason": "exact_whitespace_normalized_duplicate",
+        "retained_id": "uci-yelp-0334"
+      },
+      {
+        "id": "uci-yelp-0843",
+        "reason": "exact_whitespace_normalized_duplicate",
+        "retained_id": "uci-yelp-0380"
+      },
+      {
+        "id": "uci-yelp-0816",
+        "reason": "exact_whitespace_normalized_duplicate",
+        "retained_id": "uci-yelp-0383"
+      },
+      {
+        "id": "uci-yelp-0846",
+        "reason": "exact_whitespace_normalized_duplicate",
+        "retained_id": "uci-yelp-0505"
+      }
+    ],
+    "conflicting_label_groups": 0,
+    "text_normalization": "Unicode whitespace runs replaced by a single ASCII space; outer whitespace removed; case and punctuation retained.",
+    "deduplication": "Exact equality after text normalization across all three source domains; first source record retained if labels agree.",
+    "split_algorithm": "sklearn.model_selection.train_test_split with test_size=0.4, then test_size=0.5 on the remainder; both random_state=411 and stratified by domain:label.",
+    "split_counts": {
+      "train": 1789,
+      "validation": 596,
+      "test": 597
+    },
+    "split_domain_label_counts": {
+      "train": {
+        "amazon:0": 298,
+        "amazon:1": 296,
+        "imdb:0": 299,
+        "imdb:1": 299,
+        "yelp:0": 298,
+        "yelp:1": 299
+      },
+      "validation": {
+        "amazon:0": 99,
+        "amazon:1": 99,
+        "imdb:0": 99,
+        "imdb:1": 100,
+        "yelp:0": 99,
+        "yelp:1": 100
+      },
+      "test": {
+        "amazon:0": 100,
+        "amazon:1": 98,
+        "imdb:0": 100,
+        "imdb:1": 99,
+        "yelp:0": 100,
+        "yelp:1": 100
+      }
+    },
+    "id_definition": "uci-{domain}-{zero-based original LF-delimited record index:04d}",
+    "label_names": {
+      "0": "negative",
+      "1": "positive"
+    }
+  },
+  "retrieval": {
+    "name": "SciQ support-passage teaching retrieval subset",
+    "source_page": "https://huggingface.co/datasets/allenai/sciq",
+    "source_archive_url": "https://s3-us-west-2.amazonaws.com/ai2-website/data/SciQ.zip",
+    "source_archive_sha256": "7f3312f6ac6b09970b32942d106a8c44ec0dad46a0369f17d635aff8e348a87c",
+    "source_archive_bytes": 2821345,
+    "citation": "Welbl, J., Liu, N. F., and Gardner, M. (2017). Crowdsourcing Multiple Choice Science Questions. W-NUT. https://aclanthology.org/W17-4413/",
+    "license": "CC-BY-NC-3.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/3.0/",
+    "original_split": "validation (valid.json)",
+    "original_split_records": 1000,
+    "empty_support_or_question_records": 113,
+    "duplicate_support_records": 0,
+    "eligible_distinct_support_records": 887,
+    "selected_records": 120,
+    "selection_algorithm": "numpy.random.default_rng(411).choice(eligible_source_indices, size=120, replace=False)",
+    "selected_source_indices_in_query_order": [
+      432,
+      103,
+      108,
+      901,
+      412,
+      292,
+      870,
+      488,
+      373,
+      6,
+      360,
+      485,
+      244,
+      555,
+      924,
+      545,
+      307,
+      888,
+      518,
+      802,
+      67,
+      123,
+      738,
+      267,
+      931,
+      445,
+      372,
+      168,
+      11,
+      154,
+      201,
+      721,
+      59,
+      662,
+      198,
+      511,
+      691,
+      998,
+      830,
+      976,
+      657,
+      133,
+      603,
+      622,
+      607,
+      71,
+      815,
+      667,
+      340,
+      664,
+      242,
+      637,
+      472,
+      736,
+      39,
+      995,
+      722,
+      728,
+      644,
+      523,
+      465,
+      65,
+      313,
+      382,
+      233,
+      533,
+      880,
+      456,
+      562,
+      283,
+      745,
+      889,
+      980,
+      324,
+      286,
+      648,
+      522,
+      783,
+      250,
+      459,
+      426,
+      785,
+      88,
+      851,
+      264,
+      748,
+      206,
+      417,
+      669,
+      374,
+      29,
+      156,
+      443,
+      902,
+      444,
+      335,
+      558,
+      341,
+      449,
+      258,
+      549,
+      239,
+      13,
+      146,
+      43,
+      734,
+      190,
+      580,
+      425,
+      413,
+      826,
+      349,
+      782,
+      588,
+      743,
+      19,
+      15,
+      96,
+      867,
+      500
+    ],
+    "query_split_counts": {
+      "exploration": 20,
+      "evaluation": 100
+    },
+    "relevance_definition": "The original supporting paragraph supplied for the question; one recorded relevant document per query, not exhaustive relevance judgments.",
+    "text_modifications": "Only outer whitespace stripped; no paraphrasing.",
+    "id_definition": "sciq-validation-{zero-based original valid.json array index:04d}"
+  },
+  "files": {
+    "SOURCES.md": {
+      "bytes": 3257,
+      "sha256": "2a60651cd28f44b599062b8e5503459cbd7bacd5e579690ff37daad1efae4ec4"
+    },
+    "corpus.jsonl": {
+      "bytes": 74492,
+      "sha256": "9a9e724cb99d09293902374a8ef8d0aecc5ef5878529a341ced8ba9f87f78d50"
+    },
+    "queries.jsonl": {
+      "bytes": 21988,
+      "sha256": "f380e150bb7ba2a60b13761007588a0b05aa23ff50f467b6378b06d3f6502e25"
+    },
+    "sentiment.csv": {
+      "bytes": 288303,
+      "sha256": "468938924c959045528163ec1004ff167150ec79227f6ef98b07e13fb7afc682"
+    },
+    "source_notices/sciq_original_license.txt": {
+      "bytes": 262,
+      "sha256": "6f2f301537b1f94b025af00467a9c3412bc249a40b4075a6d31b1c21ad7359e3"
+    },
+    "source_notices/sciq_original_readme.txt": {
+      "bytes": 1894,
+      "sha256": "67c00d15da00e2ba4045930f81b051bbfab38c956dad0bb3d0c697a47efb69ec"
+    },
+    "source_notices/uci_license_and_attribution.txt": {
+      "bytes": 949,
+      "sha256": "14dc0443433c938e9c730b3dd2bef65a8165db819af0356f1dcd997e0b6bde0a"
+    },
+    "source_notices/uci_original_readme.txt": {
+      "bytes": 1070,
+      "sha256": "736c26aa54e3614459e50314ece0698051f0923d108ed53938dcb1aa0483bfd4"
+    }
+  }
+}

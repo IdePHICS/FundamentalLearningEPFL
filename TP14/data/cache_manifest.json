@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-14T14:00:32.385696+00:00",
+  "encoder": {
+    "id": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "parameters": 22713216,
+    "trainable_parameters": 0,
+    "layers": 6,
+    "heads_per_layer": 12,
+    "hidden_size": 384,
+    "mode": "eval",
+    "attention_implementation": "eager",
+    "dtype": "float32"
+  },
+  "software": {
+    "torch": "2.6.0+cpu",
+    "transformers": "4.57.6",
+    "numpy": "2.3.5"
+  },
+  "settings": {
+    "device": "cpu",
+    "threads": 2,
+    "interop_threads": 1,
+    "batch_size": 32,
+    "max_length": 256,
+    "demo_max_length": 16,
+    "seed": 411
+  },
+  "representations": {
+    "static": "Attention-mask-aware mean of model.get_input_embeddings()(input_ids), without position embeddings or the embedding LayerNorm, followed by L2 normalization.",
+    "contextual": "Attention-mask-aware mean of last_hidden_state, followed by L2 normalization.",
+    "special_tokens": "CLS and SEP included; only padding excluded, matching the model-card pooling example.",
+    "normalization_eps": 1e-12,
+    "order": "Exactly the row order in the corresponding input CSV or JSONL file."
+  },
+  "row_counts": {
+    "sentiment": 2982,
+    "documents": 120,
+    "queries": 120,
+    "probes": 6,
+    "examples": 2
+  },
+  "timing": {
+    "definition": "Wall time in seconds on the preparation host. Per-stage times include encoding and asset writing, after model loading. These are cache-generation times, not student notebook runtimes.",
+    "model_load_seconds": 0.19322827599899028,
+    "stage_seconds": {
+      "sentiment": 33.166953939999075,
+      "retrieval": 14.186207073000332,
+      "probes": 0.03057525700023689,
+      "examples": 0.030389266001293436
+    }
+  },
+  "examples": {
+    "sentences": 2,
+    "qkv_shape": [
+      2,
+      12,
+      16,
+      32
+    ],
+    "reference_attention_shape": [
+      2,
+      12,
+      16,
+      16
+    ],
+    "whole_model_attention_max_abs_error": 0.0
+  },
+  "input_files": {
+    "sentiment.csv": {
+      "sha256": "468938924c959045528163ec1004ff167150ec79227f6ef98b07e13fb7afc682",
+      "bytes": 288303
+    },
+    "corpus.jsonl": {
+      "sha256": "9a9e724cb99d09293902374a8ef8d0aecc5ef5878529a341ced8ba9f87f78d50",
+      "bytes": 74492
+    },
+    "queries.jsonl": {
+      "sha256": "f380e150bb7ba2a60b13761007588a0b05aa23ff50f467b6378b06d3f6502e25",
+      "bytes": 21988
+    }
+  },
+  "files": {
+    "examples.json": {
+      "bytes": 935,
+      "sha256": "9d725e318e2eb6f631b198bd60ef1e23075c6d1b6437d8d87d8e65636cd43dec"
+    },
+    "examples.npz": {
+      "bytes": 196427,
+      "sha256": "b02c96812947d4b186dfadae16ad21cd128f5c235b58f7b68513abac5792b4a7"
+    },
+    "probe_features.npz": {
+      "bytes": 16863,
+      "sha256": "1c256a0aa173e906e3fb042cd372c2f5d3ec6c43f459ea7afcd63c5a18fc6c9e"
+    },
+    "probes.json": {
+      "bytes": 236,
+      "sha256": "9d73f4f4ce2e097affd445ffc7757e3f37a194ee9ce2520895a108b07cd621bc"
+    },
+    "retrieval_features.npz": {
+      "bytes": 343726,
+      "sha256": "5a86ffe1e89e498d97490312c28581076ad2ab4aacf9e9db7c6f8f2724a6d0ed"
+    },
+    "sentiment_features.npz": {
+      "bytes": 8517520,
+      "sha256": "e1a2acb84d96031f25d666ea8ae63f3f916ab5306aebe1b4a2513357fbfdbfe9"
+    }
+  }
+}

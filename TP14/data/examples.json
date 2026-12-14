@@ -1,0 +1,61 @@
+{
+  "texts": [
+    "The bank approved the loan.",
+    "The bank borders the river."
+  ],
+  "tokens": [
+    [
+      "[CLS]",
+      "the",
+      "bank",
+      "approved",
+      "the",
+      "loan",
+      ".",
+      "[SEP]",
+      "[PAD]",
+      "[PAD]",
+      "[PAD]",
+      "[PAD]",
+      "[PAD]",
+      "[PAD]",
+      "[PAD]",
+      "[PAD]"
+    ],
+    [
+      "[CLS]",
+      "the",
+      "bank",
+      "borders",
+      "the",
+      "river",
+      ".",
+      "[SEP]",
+      "[PAD]",
+      "[PAD]",
+      "[PAD]",
+      "[PAD]",
+      "[PAD]",
+      "[PAD]",
+      "[PAD]",
+      "[PAD]"
+    ]
+  ],
+  "bank_indices": [
+    2,
+    2
+  ],
+  "head_index": 0,
+  "layer_index": 0,
+  "n_heads": 12,
+  "head_size": 32,
+  "hidden_size": 384,
+  "demo_max_length": 16,
+  "qkv_shape": [
+    2,
+    12,
+    16,
+    32
+  ],
+  "reference_context_definition": "Per-head value mixture before the output projection, residual connection and LayerNorm."
+}

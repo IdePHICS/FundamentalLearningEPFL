@@ -1,0 +1,18 @@
+Sentiment Labelled Sentences — license and attribution
+
+Dataset: Dimitrios Kotzias (2015), Sentiment Labelled Sentences.
+UCI Machine Learning Repository. DOI: https://doi.org/10.24432/C57604
+Source page: https://archive.ics.uci.edu/dataset/331/sentiment+labelled+sentences
+
+The source page identifies the dataset license as Creative Commons Attribution
+4.0 International (CC BY 4.0).
+License: https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Original research: Dimitrios Kotzias, Misha Denil, Nando de Freitas, and
+Padhraic Smyth. From Group to Individual Labels Using Deep Features. KDD 2015.
+
+Changes in this teaching subset: whitespace normalized; exact duplicate records
+removed across domains; fixed stratified train/validation/test splits added.
+No sentences were paraphrased and no labels were inferred or generated.
+The original dataset readme is retained beside this notice.
